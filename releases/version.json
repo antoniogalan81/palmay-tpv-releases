@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.89",
+    "version":  "1.0.90",
     "releaseDate":  "2026-12-03",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.89/Gest7-1.0.89-actualizacion.zip",
-    "sha256":  "c5497d6ddab1cbed8414650322fe2a35435470a6726b6191766f36727146ff3f",
-    "notes":  "Menus mas claros y Perfil arreglado. Reponer con busqueda por nombre, codigo, talla y color. Elegir proveedor de la lista, iconos en las familias y ventanas que se cierran pulsando fuera.",
-    "firma":  "nnwKXqYUuYb1vUX1vpS7A2gtcO+iHLHoJ6hiQG98XoDfpcFhVfsyGXBfaJQvYuhHuEVBjnlDg7PnoRH+rwtNBQ==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.90/Gest7-1.0.90-actualizacion.zip",
+    "sha256":  "e64f6f190713cc2b17c7ddbac8f7da6efef3fc76c7acccf53c66cf878ad71f50",
+    "notes":  "Mercancia nueva: consultar, enviar, recibir, contar y pedir en pantallas mas claras. Cada operacion se confirma con tu PIN. Incidencias y movimientos con su historial y correcciones.",
+    "firma":  "Rn+XPvGKDv99/x7FH5pv1tNwUFGh4zkPAt8eu4BL1oIRgEqXIZqbJZWnyuPCYcBR80NuWsZyFZf8tBlOH1vMDQ==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.89/Gest7-1.0.89.zip",
-                     "sha256":  "af908c52d3423453b5c191c955f73d0933610fa378dfd09450dcca2b30073c53"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.90/Gest7-1.0.90.zip",
+                     "sha256":  "9085966d06cff10887dc658e8ef493fc921bc14ff639faf3f18b8ee0ec854572"
                  }
 }
