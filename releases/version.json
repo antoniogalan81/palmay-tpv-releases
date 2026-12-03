@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.88",
-    "releaseDate":  "2026-11-24",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.88/Gest7-1.0.88-actualizacion.zip",
-    "sha256":  "6c4cd70514cccf2332ffd2b37de793a2118469eda426ae8ebac7e43f418e1e08",
-    "notes":  "Botones de importe mas compactos: entran mas precios en pantalla con el mismo tamano de numeros, los mismos colores y tramos. Mismos precios y mismo funcionamiento al pulsar.",
-    "firma":  "MBU/XNLqD4mtBZSc/oxXBXeGt+Tr8VO65ciaOCcD+w56JgmzZjajZacnBkXx0G0z0ZcPorE/i8ufabh/JmWoBQ==",
+    "version":  "1.0.89",
+    "releaseDate":  "2026-12-03",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.89/Gest7-1.0.89-actualizacion.zip",
+    "sha256":  "c5497d6ddab1cbed8414650322fe2a35435470a6726b6191766f36727146ff3f",
+    "notes":  "Menus mas claros y Perfil arreglado. Reponer con busqueda por nombre, codigo, talla y color. Elegir proveedor de la lista, iconos en las familias y ventanas que se cierran pulsando fuera.",
+    "firma":  "nnwKXqYUuYb1vUX1vpS7A2gtcO+iHLHoJ6hiQG98XoDfpcFhVfsyGXBfaJQvYuhHuEVBjnlDg7PnoRH+rwtNBQ==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.88/Gest7-1.0.88.zip",
-                     "sha256":  "ae27f551d7aca1bb0c139ca4b6fd91a66a5e636e4ebac26dc3272ff335d1862b"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.89/Gest7-1.0.89.zip",
+                     "sha256":  "af908c52d3423453b5c191c955f73d0933610fa378dfd09450dcca2b30073c53"
                  }
 }
