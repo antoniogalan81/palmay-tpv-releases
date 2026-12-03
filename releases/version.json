@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.90",
+    "version":  "1.0.91",
     "releaseDate":  "2026-12-03",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.90/Gest7-1.0.90-actualizacion.zip",
-    "sha256":  "e64f6f190713cc2b17c7ddbac8f7da6efef3fc76c7acccf53c66cf878ad71f50",
-    "notes":  "Mercancia nueva: consultar, enviar, recibir, contar y pedir en pantallas mas claras. Cada operacion se confirma con tu PIN. Incidencias y movimientos con su historial y correcciones.",
-    "firma":  "Rn+XPvGKDv99/x7FH5pv1tNwUFGh4zkPAt8eu4BL1oIRgEqXIZqbJZWnyuPCYcBR80NuWsZyFZf8tBlOH1vMDQ==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.91/Gest7-1.0.91-actualizacion.zip",
+    "sha256":  "8130eb0b91e179fc8aa7068709eb7cb00781857d9ef6861bce13e903a154bc4c",
+    "notes":  "Actualizacion en un solo paso, siempre a la ultima version. Iconos nuevos en familias y articulos. Varias referencias por articulo y busqueda por todas ellas. Pie del ticket mas claro: objetivo, total, descuento, cajon y cobrar.",
+    "firma":  "3YQuT4NrGl5RcrMjdBYUupKKrYHLLTkgC5Sh7S1jW9Ti/yFQDl44rF8JUGzYHNt+AAIi107aljifpUIYlNBvBA==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.90/Gest7-1.0.90.zip",
-                     "sha256":  "9085966d06cff10887dc658e8ef493fc921bc14ff639faf3f18b8ee0ec854572"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.91/Gest7-1.0.91.zip",
+                     "sha256":  "f8c4c0524d7f73d825ac74dcc7de2d38820005ec0d861e8e3166f2c29a8b2adc"
                  }
 }
