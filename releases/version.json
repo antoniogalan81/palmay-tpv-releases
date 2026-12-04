@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.91",
-    "releaseDate":  "2026-12-03",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.91/Gest7-1.0.91-actualizacion.zip",
-    "sha256":  "8130eb0b91e179fc8aa7068709eb7cb00781857d9ef6861bce13e903a154bc4c",
-    "notes":  "Actualizacion en un solo paso, siempre a la ultima version. Iconos nuevos en familias y articulos. Varias referencias por articulo y busqueda por todas ellas. Pie del ticket mas claro: objetivo, total, descuento, cajon y cobrar.",
-    "firma":  "3YQuT4NrGl5RcrMjdBYUupKKrYHLLTkgC5Sh7S1jW9Ti/yFQDl44rF8JUGzYHNt+AAIi107aljifpUIYlNBvBA==",
+    "version":  "1.0.92",
+    "releaseDate":  "2026-12-04",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.92/Gest7-1.0.92-actualizacion.zip",
+    "sha256":  "25b6167e6fd8c227cc22a5037f0cc30158ab8f224610bbfaea9e9c37123b0fb9",
+    "notes":  "Mercancia mas clara. Pedir: una tarjeta por articulo con su rejilla de tallas y Anadir lo que falta. Por reponer solo cuenta lo que la tienda ha trabajado. Enviar distingue origen, destino y lo que se envia, y avisa si una talla se queda a 0. Recibir ordenado por estado.",
+    "firma":  "6hVWnOfy4D9bOG+6vk1wn59Zb5sXfAVRozIZz9IDAg957GgjfrNgkfZtfFucwcuYnyMfJUut8hj1gAsQksVxAg==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.91/Gest7-1.0.91.zip",
-                     "sha256":  "f8c4c0524d7f73d825ac74dcc7de2d38820005ec0d861e8e3166f2c29a8b2adc"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.92/Gest7-1.0.92.zip",
+                     "sha256":  "65e1d313788c9237f12e1a0ae6baeb8240423167b19f5b647b3d57caf3606526"
                  }
 }
