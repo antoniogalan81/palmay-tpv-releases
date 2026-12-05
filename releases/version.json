@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.93",
+    "version":  "1.0.94",
     "releaseDate":  "2026-12-05",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.93/Gest7-1.0.93-actualizacion.zip",
-    "sha256":  "443c2a7f13ae51b807844727a58d4c8665a9477b8e75855764e32f897328e3e3",
-    "notes":  "Vales con el PIN de cada empleada y su motivo. Mercancia: lo recibido no se vende hasta confirmarlo, existencias de todas las tiendas, tallas agotadas tachadas y sin vender sin existencias, bandejas mas compactas. Crear factura con cliente, fichas de cliente, movimientos de caja, refuerzo en la c...",
-    "firma":  "Ksa5fR7b7GQSeho6CQikMh5OUXH1UAsRK1Szb2l9rxQkMPWyh5ReLeXOggLNAC0Oxd64RJ+IJE3J35p76Z40CA==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.94/Gest7-1.0.94-actualizacion.zip",
+    "sha256":  "5c0677554c61ebc9d6d114ba52c83f9f93968d6265d7b324544786f6454cbf6e",
+    "notes":  "Mercancia: inicio con Hacer ahora y Seguimiento; pedidos, envios y recepciones seguidos desde las dos tiendas, rechazado y Ha llegado de proveedor; Movimientos con filtros. Vender: lo pendiente se ve atenuado y no se vende, tambien con escaner; reserva efectiva sin contar dos veces.",
+    "firma":  "W7rV3TLvk2dbfgR4jRI11uc9q9HwCvPiPOYw4GoCYAivkNJEA7BrZ663IRsroXwq8jwgfA+NtI/dSmXne/A0DA==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.93/Gest7-1.0.93.zip",
-                     "sha256":  "243daaed617345696e936821183ec15a44590447dcf707533478ba36ce7235b9"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.94/Gest7-1.0.94.zip",
+                     "sha256":  "b18736042eb783c708eb31926ae71ec805367904fa0dc6590afcf21b19285f56"
                  }
 }
