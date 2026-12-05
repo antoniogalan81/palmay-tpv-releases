@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.92",
-    "releaseDate":  "2026-12-04",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.92/Gest7-1.0.92-actualizacion.zip",
-    "sha256":  "25b6167e6fd8c227cc22a5037f0cc30158ab8f224610bbfaea9e9c37123b0fb9",
-    "notes":  "Mercancia mas clara. Pedir: una tarjeta por articulo con su rejilla de tallas y Anadir lo que falta. Por reponer solo cuenta lo que la tienda ha trabajado. Enviar distingue origen, destino y lo que se envia, y avisa si una talla se queda a 0. Recibir ordenado por estado.",
-    "firma":  "6hVWnOfy4D9bOG+6vk1wn59Zb5sXfAVRozIZz9IDAg957GgjfrNgkfZtfFucwcuYnyMfJUut8hj1gAsQksVxAg==",
+    "version":  "1.0.93",
+    "releaseDate":  "2026-12-05",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.93/Gest7-1.0.93-actualizacion.zip",
+    "sha256":  "443c2a7f13ae51b807844727a58d4c8665a9477b8e75855764e32f897328e3e3",
+    "notes":  "Vales con el PIN de cada empleada y su motivo. Mercancia: lo recibido no se vende hasta confirmarlo, existencias de todas las tiendas, tallas agotadas tachadas y sin vender sin existencias, bandejas mas compactas. Crear factura con cliente, fichas de cliente, movimientos de caja, refuerzo en la c...",
+    "firma":  "Ksa5fR7b7GQSeho6CQikMh5OUXH1UAsRK1Szb2l9rxQkMPWyh5ReLeXOggLNAC0Oxd64RJ+IJE3J35p76Z40CA==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.92/Gest7-1.0.92.zip",
-                     "sha256":  "65e1d313788c9237f12e1a0ae6baeb8240423167b19f5b647b3d57caf3606526"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.93/Gest7-1.0.93.zip",
+                     "sha256":  "243daaed617345696e936821183ec15a44590447dcf707533478ba36ce7235b9"
                  }
 }
