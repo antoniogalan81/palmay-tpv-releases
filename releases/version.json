@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.94",
-    "releaseDate":  "2026-12-05",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.94/Gest7-1.0.94-actualizacion.zip",
-    "sha256":  "5c0677554c61ebc9d6d114ba52c83f9f93968d6265d7b324544786f6454cbf6e",
-    "notes":  "Mercancia: inicio con Hacer ahora y Seguimiento; pedidos, envios y recepciones seguidos desde las dos tiendas, rechazado y Ha llegado de proveedor; Movimientos con filtros. Vender: lo pendiente se ve atenuado y no se vende, tambien con escaner; reserva efectiva sin contar dos veces.",
-    "firma":  "W7rV3TLvk2dbfgR4jRI11uc9q9HwCvPiPOYw4GoCYAivkNJEA7BrZ663IRsroXwq8jwgfA+NtI/dSmXne/A0DA==",
+    "version":  "1.0.95",
+    "releaseDate":  "2026-12-06",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.95/Gest7-1.0.95-actualizacion.zip",
+    "sha256":  "2ea5ffbd80c2f0797e41305b000c1c7ad7c646405b43994d49f67f851ee0a6fc",
+    "notes":  "Mercancia: Nos han pedido abre en lo pedido con foto, tallas, referencias y codigos; el lector suma a la linea buena y avisa de lo distinto. Recibir: esperada, comprobada, correcta, danada y pendiente; nada entra en stock hasta confirmarlo. Movimientos por paginas.",
+    "firma":  "iO4369h8Ns81x9eswBKjT/d+QbVuoDvIHQaHTcGDi3dZC3Cg8tNW+hbPW73pwqDHRV6XTqLyxKlCCM0tbfd6DA==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.94/Gest7-1.0.94.zip",
-                     "sha256":  "b18736042eb783c708eb31926ae71ec805367904fa0dc6590afcf21b19285f56"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.95/Gest7-1.0.95.zip",
+                     "sha256":  "64eb8759a02fa164dc9beb5559aa1b7021a97576cc3741e762f9ec281d18fdb3"
                  }
 }
