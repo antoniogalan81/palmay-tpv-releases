@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.96",
-    "releaseDate":  "2026-12-07",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.96/Gest7-1.0.96-actualizacion.zip",
-    "sha256":  "951f7ff3faabb26c5fd85549b0a2208c7eedbf9ce6a5e645e8476016e14160cd",
-    "notes":  "Mensajes: la Administracion y las companeras pueden avisar a la tienda o a una persona. Salen en la caja con Aplazar 15 min o Cerrar. Nuevo boton Mensajes para escribirlos, programarlos o repetirlos desde la caja.",
-    "firma":  "grWYtOD6n57lP7ocJfrnFY9IQQY/wSX6sh4D6qhAe2qmbFjfNVCyJREwcJmLb/J6McizHthHUax5mRVR4998Cw==",
+    "version":  "1.0.97",
+    "releaseDate":  "2026-12-09",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.97/Gest7-1.0.97-actualizacion.zip",
+    "sha256":  "a12511b95354a67f534deba436cd84ff44070f62a9557be8c48a2e9ffe9584d7",
+    "notes":  "Modo mixto: vender por importe y por referencia con el buscador completo; botones de precios que se adaptan a la ventana.",
+    "firma":  "m3CbaYR+c0ArlO1eAImg9f5FM9rT50W2mTAfTiPScPwXWWwL46zeLuw3mAQFeXPN8+LxsJVhpbzxkVvJwREIDQ==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.96/Gest7-1.0.96.zip",
-                     "sha256":  "d564f6a067fca455681b6cc3c272a8a2f59b1cce969f051f9e4c41bb59723a38"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.97/Gest7-1.0.97.zip",
+                     "sha256":  "6145fe8a3b06269a838aafcd29eb4e761b215ea14afa8fa7d17562369ac81efa"
                  }
 }
