@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.98",
+    "version":  "1.0.99",
     "releaseDate":  "2026-12-10",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.98/Gest7-1.0.98-actualizacion.zip",
-    "sha256":  "29751bf2ec068bf5d95b2cb62b6cfc1288f62c6500993597b36eacf15e038783",
-    "notes":  "Mercancia: QR para dar de alta articulos desde el movil (solo empresas con la captura activada) y QR de pedidos que ahora abren bien. Vender: con pocos precios los botones crecen y aprovechan toda la zona. Avisos a Administracion con reintentos.",
-    "firma":  "wjVBHOMJ+QGj+aDFvYzgpXOeTaRIKA7PhPzpo4edCcA9zWvRh8aXbRRXJ5aXEVO+AyRk9MnJosSuaOihEpo0Bw==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.99/Gest7-1.0.99-actualizacion.zip",
+    "sha256":  "66966838e7200fcfc5f5d865d32f72c9197830d744c0f98419a915876cf39275",
+    "notes":  "Mercancia: el QR para dar de alta articulos desde el movil se ve arriba, sin desplazar. Vender: los botones de precio llenan toda la zona y son mas comodos de pulsar. Incluye todo lo de la 1.0.98.",
+    "firma":  "KCqi77r2U2aInpkpEAU1P8Ebc7Y2yHPrEf5JewiJJQPi5GgPNO7m3G1LsZMX3Ys51e5aqjZ0w2671nJED8/qAQ==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.98/Gest7-1.0.98.zip",
-                     "sha256":  "987e44a49b96489cf5c267b9cf7060c1603dc147ed294306d8fcfba81c3ea7c5"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.99/Gest7-1.0.99.zip",
+                     "sha256":  "ed236dde9dbbcc203ada8182d53446e934d60e87f3cc934e61608497fa2d12a0"
                  }
 }
