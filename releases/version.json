@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.97",
-    "releaseDate":  "2026-12-09",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.97/Gest7-1.0.97-actualizacion.zip",
-    "sha256":  "a12511b95354a67f534deba436cd84ff44070f62a9557be8c48a2e9ffe9584d7",
-    "notes":  "Modo mixto: vender por importe y por referencia con el buscador completo; botones de precios que se adaptan a la ventana.",
-    "firma":  "m3CbaYR+c0ArlO1eAImg9f5FM9rT50W2mTAfTiPScPwXWWwL46zeLuw3mAQFeXPN8+LxsJVhpbzxkVvJwREIDQ==",
+    "version":  "1.0.98",
+    "releaseDate":  "2026-12-10",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.98/Gest7-1.0.98-actualizacion.zip",
+    "sha256":  "29751bf2ec068bf5d95b2cb62b6cfc1288f62c6500993597b36eacf15e038783",
+    "notes":  "Mercancia: QR para dar de alta articulos desde el movil (solo empresas con la captura activada) y QR de pedidos que ahora abren bien. Vender: con pocos precios los botones crecen y aprovechan toda la zona. Avisos a Administracion con reintentos.",
+    "firma":  "wjVBHOMJ+QGj+aDFvYzgpXOeTaRIKA7PhPzpo4edCcA9zWvRh8aXbRRXJ5aXEVO+AyRk9MnJosSuaOihEpo0Bw==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.97/Gest7-1.0.97.zip",
-                     "sha256":  "6145fe8a3b06269a838aafcd29eb4e761b215ea14afa8fa7d17562369ac81efa"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.98/Gest7-1.0.98.zip",
+                     "sha256":  "987e44a49b96489cf5c267b9cf7060c1603dc147ed294306d8fcfba81c3ea7c5"
                  }
 }
