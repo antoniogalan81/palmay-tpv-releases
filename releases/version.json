@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.99",
-    "releaseDate":  "2026-12-10",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.99/Gest7-1.0.99-actualizacion.zip",
-    "sha256":  "66966838e7200fcfc5f5d865d32f72c9197830d744c0f98419a915876cf39275",
-    "notes":  "Mercancia: el QR para dar de alta articulos desde el movil se ve arriba, sin desplazar. Vender: los botones de precio llenan toda la zona y son mas comodos de pulsar. Incluye todo lo de la 1.0.98.",
-    "firma":  "KCqi77r2U2aInpkpEAU1P8Ebc7Y2yHPrEf5JewiJJQPi5GgPNO7m3G1LsZMX3Ys51e5aqjZ0w2671nJED8/qAQ==",
+    "version":  "1.0.101",
+    "releaseDate":  "2026-12-11",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.101/Gest7-1.0.101-actualizacion.zip",
+    "sha256":  "32d8ebe85ef9bf287817f89c785f84ecbf5a35bd82a80e089ea756eecb6183ec",
+    "notes":  "Conexion: la caja puede cambiar sola al nuevo servidor de datos de GEST7 cuando se indique, sin volver a vincularla y sin perder nada pendiente. Mercancia: codigos de barras compartidos entre varios articulos y contador comun en cada talla.",
+    "firma":  "WrDhu9vGIXsxT9xlkLoj3Ntqy374+6pV6vUnL4h0VtkLRUxd+lUs0NqZFfahcVS0XSQgLr0ZArjpUNuFzlesCw==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.99/Gest7-1.0.99.zip",
-                     "sha256":  "ed236dde9dbbcc203ada8182d53446e934d60e87f3cc934e61608497fa2d12a0"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.101/Gest7-1.0.101.zip",
+                     "sha256":  "96dafaaa8e3cf12d542dec4488fe3ec6c55f5a1c7ffccb4c9d6907a9c16806db"
                  }
 }
