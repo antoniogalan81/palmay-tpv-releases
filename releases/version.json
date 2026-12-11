@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.101",
+    "version":  "1.0.102",
     "releaseDate":  "2026-12-11",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.101/Gest7-1.0.101-actualizacion.zip",
-    "sha256":  "32d8ebe85ef9bf287817f89c785f84ecbf5a35bd82a80e089ea756eecb6183ec",
-    "notes":  "Conexion: la caja puede cambiar sola al nuevo servidor de datos de GEST7 cuando se indique, sin volver a vincularla y sin perder nada pendiente. Mercancia: codigos de barras compartidos entre varios articulos y contador comun en cada talla.",
-    "firma":  "WrDhu9vGIXsxT9xlkLoj3Ntqy374+6pV6vUnL4h0VtkLRUxd+lUs0NqZFfahcVS0XSQgLr0ZArjpUNuFzlesCw==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.102/Gest7-1.0.102-actualizacion.zip",
+    "sha256":  "6412cde1ec8468f070dc4cc853b8fb35cef17cc6540d22c40584ce9c47147ce6",
+    "notes":  "Fotos: la caja descarga y guarda las imagenes de los articulos desde el nuevo almacen de fotos de GEST7, tambien sin conexion despues.",
+    "firma":  "FwRMbpI714csyluv7whcylQzSLMCql0MJdYOEJGB6MaPt8tJJ+wXjOFedFm/cqLj1a+lXhCFUUSpa3kftx5RAg==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.101/Gest7-1.0.101.zip",
-                     "sha256":  "96dafaaa8e3cf12d542dec4488fe3ec6c55f5a1c7ffccb4c9d6907a9c16806db"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.102/Gest7-1.0.102.zip",
+                     "sha256":  "45a48cf7319cb141261c351241691667be109669feff4ed98ce9749e331566f8"
                  }
 }
