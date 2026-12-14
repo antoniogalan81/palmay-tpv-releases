@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.102",
-    "releaseDate":  "2026-12-11",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.102/Gest7-1.0.102-actualizacion.zip",
-    "sha256":  "6412cde1ec8468f070dc4cc853b8fb35cef17cc6540d22c40584ce9c47147ce6",
-    "notes":  "Fotos: la caja descarga y guarda las imagenes de los articulos desde el nuevo almacen de fotos de GEST7, tambien sin conexion despues.",
-    "firma":  "FwRMbpI714csyluv7whcylQzSLMCql0MJdYOEJGB6MaPt8tJJ+wXjOFedFm/cqLj1a+lXhCFUUSpa3kftx5RAg==",
+    "version":  "1.0.103",
+    "releaseDate":  "2026-12-14",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.103/Gest7-1.0.103-actualizacion.zip",
+    "sha256":  "7434bb3811558016e6f817ea5c1b680886fbc3d94418acab9772ed08104ddc31",
+    "notes":  "Correccion critica: las ventas ya no se dan por subidas ante un error vacio del servidor (502) y se recuperan. Recuentos: cada empleada confirma su recuento con su propio PIN, sin encargada.",
+    "firma":  "JuPZmcgVRXvakyfOyHqq+0nYu/JkCVtdm+qkJMJdnWvEuSA/EE7DQG5mfijlIs06AO1erKSk4ayB+WETR5iNDw==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.102/Gest7-1.0.102.zip",
-                     "sha256":  "45a48cf7319cb141261c351241691667be109669feff4ed98ce9749e331566f8"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.103/Gest7-1.0.103.zip",
+                     "sha256":  "e76dcc2ba80e6c10b1a610752d5af3939fb89921e4e81f2b5ceb46652d864792"
                  }
 }
