@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.103",
+    "version":  "1.0.104",
     "releaseDate":  "2026-12-14",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.103/Gest7-1.0.103-actualizacion.zip",
-    "sha256":  "7434bb3811558016e6f817ea5c1b680886fbc3d94418acab9772ed08104ddc31",
-    "notes":  "Correccion critica: las ventas ya no se dan por subidas ante un error vacio del servidor (502) y se recuperan. Recuentos: cada empleada confirma su recuento con su propio PIN, sin encargada.",
-    "firma":  "JuPZmcgVRXvakyfOyHqq+0nYu/JkCVtdm+qkJMJdnWvEuSA/EE7DQG5mfijlIs06AO1erKSk4ayB+WETR5iNDw==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.104/Gest7-1.0.104-actualizacion.zip",
+    "sha256":  "73c624c94eeac175d223ee2fefda9540c04492a095f065f56e0d19e5ec012164",
+    "notes":  "Editar existencias desde Consultar con PIN personal; alertas de ajustes de stock en Administracion; las cajas sin respuesta de la plataforma vuelven a actualizarse solas.",
+    "firma":  "lBAGoTrNW1xNctwNAZZLt0TfyIqln5SsMSOL25eyuuvN1W8HMctgOWlZwq1qrx68zQqr9I4UD+smQUUQAg7sBQ==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.103/Gest7-1.0.103.zip",
-                     "sha256":  "e76dcc2ba80e6c10b1a610752d5af3939fb89921e4e81f2b5ceb46652d864792"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.104/Gest7-1.0.104.zip",
+                     "sha256":  "7cbe7f40032d15ffc6ff6d4ec530bbcce8bf7323e3483dbb54301bcfa352c5f1"
                  }
 }
