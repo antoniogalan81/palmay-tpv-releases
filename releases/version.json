@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.104",
-    "releaseDate":  "2026-12-14",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.104/Gest7-1.0.104-actualizacion.zip",
-    "sha256":  "73c624c94eeac175d223ee2fefda9540c04492a095f065f56e0d19e5ec012164",
-    "notes":  "Editar existencias desde Consultar con PIN personal; alertas de ajustes de stock en Administracion; las cajas sin respuesta de la plataforma vuelven a actualizarse solas.",
-    "firma":  "lBAGoTrNW1xNctwNAZZLt0TfyIqln5SsMSOL25eyuuvN1W8HMctgOWlZwq1qrx68zQqr9I4UD+smQUUQAg7sBQ==",
+    "version":  "1.0.105",
+    "releaseDate":  "2026-12-15",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.105/Gest7-1.0.105-actualizacion.zip",
+    "sha256":  "3e95363f4a80d319a3c745057ef6f81ecb319b2074b89eaeac554098fe9a2f51",
+    "notes":  "Mercancia \u003e Consultar: Editar unidades en la ficha del articulo, todas las tallas y colores a la vez, con tu PIN. Corrige el error al editar existencias.",
+    "firma":  "LoYSA3sTPnmATkBtu5j6F6HE5vY5gSlx1rM8mLFpK6GAmgJH+56KsJv7dyPLIr+nMi15I8Lsz8dwAgPNA3nHAQ==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.104/Gest7-1.0.104.zip",
-                     "sha256":  "7cbe7f40032d15ffc6ff6d4ec530bbcce8bf7323e3483dbb54301bcfa352c5f1"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.105/Gest7-1.0.105.zip",
+                     "sha256":  "fd9a574336fbb11e95edec7dfabfdbefee80b699c7e4a4814a69a3dfa2781d64"
                  }
 }
