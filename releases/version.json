@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.109",
-    "releaseDate":  "2026-12-17",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.109/Gest7-1.0.109-actualizacion.zip",
-    "sha256":  "ac8eb83089eac1335629b003fb5d8c110c40b7097dd7e9b2fc14bfc3689255c0",
-    "notes":  "TPV Administrador: la administracion ve el TPV real de sus tiendas desde su ordenador, en modo solo ver y con su propio acceso. Las cajas de las tiendas ya no muestran la opcion Solo ver.",
-    "firma":  "8nGr7cc2LwmZczrWPX2m60ukN+R+dpqXjUYGSEGGRwmpIyoON3QYPGG5xKMRaoWn3OGr2c0SWRrgiY0stytpBg==",
+    "version":  "1.0.110",
+    "releaseDate":  "2026-12-18",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.110/Gest7-1.0.110-actualizacion.zip",
+    "sha256":  "6c76df054b5553cb6a5f28fab36027da91956ab7ca18bb6a2e205c0c956f9fb9",
+    "notes":  "Los cierres de caja que ya estaban en la nube se comprueban y dejan de reintentarse; si no coinciden, aparece un aviso",
+    "firma":  "7TMDW7IwWcI5dVaEuBzpHX2ypXnSFnq5GvVEmPP6CePlDWqUsjfkLSMDftDwfMzTanxKcS2UDO4ZK/8UvHgeAA==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.109/Gest7-1.0.109.zip",
-                     "sha256":  "d2834f110488d90610442680f1b1f467a0fe63dfadbc9fb8fd8627fb8e6b9a8a"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.110/Gest7-1.0.110.zip",
+                     "sha256":  "ef2d707b4b12ae27d67abf424eb2512900307edfb53bf1d024ffd407195efc3a"
                  }
 }
