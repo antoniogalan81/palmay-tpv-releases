@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.105",
-    "releaseDate":  "2026-12-15",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.105/Gest7-1.0.105-actualizacion.zip",
-    "sha256":  "3e95363f4a80d319a3c745057ef6f81ecb319b2074b89eaeac554098fe9a2f51",
-    "notes":  "Mercancia \u003e Consultar: Editar unidades en la ficha del articulo, todas las tallas y colores a la vez, con tu PIN. Corrige el error al editar existencias.",
-    "firma":  "LoYSA3sTPnmATkBtu5j6F6HE5vY5gSlx1rM8mLFpK6GAmgJH+56KsJv7dyPLIr+nMi15I8Lsz8dwAgPNA3nHAQ==",
+    "version":  "1.0.106",
+    "releaseDate":  "2026-12-17",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.106/Gest7-1.0.106-actualizacion.zip",
+    "sha256":  "18f5c0f142ff8a4290c78fc27ff98d97a73dbe1cc78752f6a1b5200bb2055998",
+    "notes":  "Los cambios de articulos llegan a la caja en segundos. Desde Mercancia se pueden dar de alta articulos, y si una busqueda no encuentra un articulo se puede crear al momento.",
+    "firma":  "M0blP9V1vUejL8mtOOqRAz8pdurb5DX2QoJNSQwxzjmqS3p66ZqcmjDDeHDL2M3rG1MlbnN8L8buYvXsoxLHAg==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.105/Gest7-1.0.105.zip",
-                     "sha256":  "fd9a574336fbb11e95edec7dfabfdbefee80b699c7e4a4814a69a3dfa2781d64"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.106/Gest7-1.0.106.zip",
+                     "sha256":  "fc32c6c5d70307b502dc4c621c67a1237020b5c2941e71733a3562ca5cdac31e"
                  }
 }
