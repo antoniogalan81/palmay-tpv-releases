@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.107",
+    "version":  "1.0.108",
     "releaseDate":  "2026-12-17",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.107/Gest7-1.0.107-actualizacion.zip",
-    "sha256":  "c1ec78915512517df97fcfa175f91397aed873835c8c11cc0448425f41031bb5",
-    "notes":  "La caja pregunta si ha llegado un refuerzo 15 minutos despues de su hora de entrada, y si sigue en la tienda 15 minutos despues de su hora de salida. Con varias cajas, lo que responde una ya no se pregunta en las demas.",
-    "firma":  "b7Ymg0DT445fT7J/rBvkRtyL6znxtE6EWprweiVJHq0BEzDgJZthd8CHcxHGsIzxOyk3mMXu64CpUJ4xfcesDA==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.108/Gest7-1.0.108-actualizacion.zip",
+    "sha256":  "b3be4d188cbffa58512e607521949bb5955a177288a578b9aed53434e0dd588f",
+    "notes":  "Modo Solo ver: la administracion puede ver el TPV de una tienda desde su ordenador, con sus datos reales, sin vender, cobrar ni cambiar nada (Ajustes, Conectar con mi cuenta GEST7, Solo ver).",
+    "firma":  "ZhKxLv09p806QD9xybXWM3IBVWbDEHKkhfIU7biRE3nWbJ7rMbf+Redtfbvqt9legKuULIOPJe2W46Tzfu5VAQ==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.107/Gest7-1.0.107.zip",
-                     "sha256":  "23e17c2e61d7371280e57e6e849dcfb2716a160f20972ca03e3286605bc31adf"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.108/Gest7-1.0.108.zip",
+                     "sha256":  "692381a04ca39aacb6de4d2d0200b235abfe3de807b73972cfa681f99fd5f37d"
                  }
 }
