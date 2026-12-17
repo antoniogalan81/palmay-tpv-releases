@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.106",
+    "version":  "1.0.107",
     "releaseDate":  "2026-12-17",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.106/Gest7-1.0.106-actualizacion.zip",
-    "sha256":  "18f5c0f142ff8a4290c78fc27ff98d97a73dbe1cc78752f6a1b5200bb2055998",
-    "notes":  "Los cambios de articulos llegan a la caja en segundos. Desde Mercancia se pueden dar de alta articulos, y si una busqueda no encuentra un articulo se puede crear al momento.",
-    "firma":  "M0blP9V1vUejL8mtOOqRAz8pdurb5DX2QoJNSQwxzjmqS3p66ZqcmjDDeHDL2M3rG1MlbnN8L8buYvXsoxLHAg==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.107/Gest7-1.0.107-actualizacion.zip",
+    "sha256":  "c1ec78915512517df97fcfa175f91397aed873835c8c11cc0448425f41031bb5",
+    "notes":  "La caja pregunta si ha llegado un refuerzo 15 minutos despues de su hora de entrada, y si sigue en la tienda 15 minutos despues de su hora de salida. Con varias cajas, lo que responde una ya no se pregunta en las demas.",
+    "firma":  "b7Ymg0DT445fT7J/rBvkRtyL6znxtE6EWprweiVJHq0BEzDgJZthd8CHcxHGsIzxOyk3mMXu64CpUJ4xfcesDA==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.106/Gest7-1.0.106.zip",
-                     "sha256":  "fc32c6c5d70307b502dc4c621c67a1237020b5c2941e71733a3562ca5cdac31e"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.107/Gest7-1.0.107.zip",
+                     "sha256":  "23e17c2e61d7371280e57e6e849dcfb2716a160f20972ca03e3286605bc31adf"
                  }
 }
