@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.112",
+    "version":  "1.0.113",
     "releaseDate":  "2026-12-18",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.112/Gest7-1.0.112-actualizacion.zip",
-    "sha256":  "f02e6cb493997e4cc82a584ab0e3942672e918657610e404aa5a45a5d8b4dec3",
-    "notes":  "Ayuda mejorada: boton Ayuda mas visible, interrogaciones junto a cada boton, guias paso a paso y la ayuda sigue abierta al cambiar de pantalla. Correcciones en Recibir, hora de entrada y reimprimir.",
-    "firma":  "2miMNR7oF9j+gPnszfVVrvQ0kK2m6UNwmrR67GnuiVqMy2jKcp4oolTALnmVXC2YnU9vHhAU1Qbtx8oBfa03CA==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.113/Gest7-1.0.113-actualizacion.zip",
+    "sha256":  "163293bce285d4c73d1701a60d68a4c4220f822326628ff1db9ece1d4233c632",
+    "notes":  "La ayuda mide que respuestas se consultan para mejorarlas",
+    "firma":  "er1zidAm2Oaa5xkIMKQqn3OHNSXHewgJ6p7VylFj0y/4XqaNTcYOfSTuoB3Tkw69i7S2d/8naC0rxSmQsMW6Ag==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.112/Gest7-1.0.112.zip",
-                     "sha256":  "eceb0b54da771b1f8cc0325f9b3a50bb35ec01801e3217e3abcdc386bbb3d496"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.113/Gest7-1.0.113.zip",
+                     "sha256":  "521cd4ce84dc8e71a2bbd86fa7b0681dab5c4917a5c1e51e6d42eab58ec90fa9"
                  }
 }
