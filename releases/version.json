@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.113",
+    "version":  "1.0.114",
     "releaseDate":  "2026-12-18",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.113/Gest7-1.0.113-actualizacion.zip",
-    "sha256":  "163293bce285d4c73d1701a60d68a4c4220f822326628ff1db9ece1d4233c632",
-    "notes":  "La ayuda mide que respuestas se consultan para mejorarlas",
-    "firma":  "er1zidAm2Oaa5xkIMKQqn3OHNSXHewgJ6p7VylFj0y/4XqaNTcYOfSTuoB3Tkw69i7S2d/8naC0rxSmQsMW6Ag==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.114/Gest7-1.0.114-actualizacion.zip",
+    "sha256":  "1da40208add86ce4b04f07d50c85e0eb9fbb40a5cd49cc3de88e89d3ce2213c7",
+    "notes":  "Si la ayuda no sabe la respuesta, indica a quien preguntar",
+    "firma":  "uQvpr9hYzHNNiCPxcRcw9+fDYoC2XPtGV8cxCE7MvmPRDkI4xCimmAbn5xK2BveALbxyvF3eFk75D2F7l160Bg==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.113/Gest7-1.0.113.zip",
-                     "sha256":  "521cd4ce84dc8e71a2bbd86fa7b0681dab5c4917a5c1e51e6d42eab58ec90fa9"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.114/Gest7-1.0.114.zip",
+                     "sha256":  "f884045c7a6f4ba1b7bc1f2b2810645837d05b47eb3f1ddb43cc700f8c71828d"
                  }
 }
