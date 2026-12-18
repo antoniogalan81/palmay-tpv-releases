@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.110",
+    "version":  "1.0.111",
     "releaseDate":  "2026-12-18",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.110/Gest7-1.0.110-actualizacion.zip",
-    "sha256":  "6c76df054b5553cb6a5f28fab36027da91956ab7ca18bb6a2e205c0c956f9fb9",
-    "notes":  "Los cierres de caja que ya estaban en la nube se comprueban y dejan de reintentarse; si no coinciden, aparece un aviso",
-    "firma":  "7TMDW7IwWcI5dVaEuBzpHX2ypXnSFnq5GvVEmPP6CePlDWqUsjfkLSMDftDwfMzTanxKcS2UDO4ZK/8UvHgeAA==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.111/Gest7-1.0.111-actualizacion.zip",
+    "sha256":  "b1add5832e5233c1be054348a0c387c07633820600b00117729f3987306692a8",
+    "notes":  "Ayuda: boton de interrogacion con respuestas paso a paso y acceso directo a cada pantalla. Mercancia: los codigos quitados en Administracion desaparecen de la caja; Recibir avisa si queda pendiente de enviar.",
+    "firma":  "Wx1+aX/BN3o+mf2hxv2at0fwZHydseyLR1O63WvnGKucWDFgnUP3or+HC1L8H/H5wzIbSvV+lxEyoVOyLuHWCQ==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.110/Gest7-1.0.110.zip",
-                     "sha256":  "ef2d707b4b12ae27d67abf424eb2512900307edfb53bf1d024ffd407195efc3a"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.111/Gest7-1.0.111.zip",
+                     "sha256":  "a23b6584acf1991a2a86ec2977f75b609dc08c6df81e7232130d69ddb7a95025"
                  }
 }
