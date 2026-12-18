@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.114",
+    "version":  "1.0.115",
     "releaseDate":  "2026-12-18",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.114/Gest7-1.0.114-actualizacion.zip",
-    "sha256":  "1da40208add86ce4b04f07d50c85e0eb9fbb40a5cd49cc3de88e89d3ce2213c7",
-    "notes":  "Si la ayuda no sabe la respuesta, indica a quien preguntar",
-    "firma":  "uQvpr9hYzHNNiCPxcRcw9+fDYoC2XPtGV8cxCE7MvmPRDkI4xCimmAbn5xK2BveALbxyvF3eFk75D2F7l160Bg==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.115/Gest7-1.0.115-actualizacion.zip",
+    "sha256":  "37c9fe37d1e324cb484302a2b943ecf13f17caa58478330dba6375ab3a8c75da",
+    "notes":  "La ayuda ya no tapa el ticket en pantallas estrechas. Ticket medio descontando devoluciones, igual que en la Administracion.",
+    "firma":  "FjsPwMIxQq5VOERiTJEW7gZc4fLIVU0avRCA9KwNUY8gsUnEnY/kYNfb3DcKYpSRcBFHCRWVMDWOVFPbHU/kBw==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.114/Gest7-1.0.114.zip",
-                     "sha256":  "f884045c7a6f4ba1b7bc1f2b2810645837d05b47eb3f1ddb43cc700f8c71828d"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.115/Gest7-1.0.115.zip",
+                     "sha256":  "ba79b6bf6437c724a5461c1818a9660d775256d2cda15476cfe3035b08b6ade3"
                  }
 }
