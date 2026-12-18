@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.111",
+    "version":  "1.0.112",
     "releaseDate":  "2026-12-18",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.111/Gest7-1.0.111-actualizacion.zip",
-    "sha256":  "b1add5832e5233c1be054348a0c387c07633820600b00117729f3987306692a8",
-    "notes":  "Ayuda: boton de interrogacion con respuestas paso a paso y acceso directo a cada pantalla. Mercancia: los codigos quitados en Administracion desaparecen de la caja; Recibir avisa si queda pendiente de enviar.",
-    "firma":  "Wx1+aX/BN3o+mf2hxv2at0fwZHydseyLR1O63WvnGKucWDFgnUP3or+HC1L8H/H5wzIbSvV+lxEyoVOyLuHWCQ==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.112/Gest7-1.0.112-actualizacion.zip",
+    "sha256":  "f02e6cb493997e4cc82a584ab0e3942672e918657610e404aa5a45a5d8b4dec3",
+    "notes":  "Ayuda mejorada: boton Ayuda mas visible, interrogaciones junto a cada boton, guias paso a paso y la ayuda sigue abierta al cambiar de pantalla. Correcciones en Recibir, hora de entrada y reimprimir.",
+    "firma":  "2miMNR7oF9j+gPnszfVVrvQ0kK2m6UNwmrR67GnuiVqMy2jKcp4oolTALnmVXC2YnU9vHhAU1Qbtx8oBfa03CA==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.111/Gest7-1.0.111.zip",
-                     "sha256":  "a23b6584acf1991a2a86ec2977f75b609dc08c6df81e7232130d69ddb7a95025"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.112/Gest7-1.0.112.zip",
+                     "sha256":  "eceb0b54da771b1f8cc0325f9b3a50bb35ec01801e3217e3abcdc386bbb3d496"
                  }
 }
