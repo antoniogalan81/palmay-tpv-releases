@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.116",
-    "releaseDate":  "2026-12-18",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.116/Gest7-1.0.116-actualizacion.zip",
-    "sha256":  "3f8e5b03934dab69b3ccb321d2722c7f8255e17e15adfc1ddbbaab01af89083a",
-    "notes":  "La ayuda ya no tapa el ticket con la ventana estrecha. Ticket medio descontando devoluciones.",
-    "firma":  "QIXC8xHbJpD0jjwtRt6nrS7pQNGBuDrD+WXllOIiHkUmGoikq2PTrB+JNVBS665g9FR6xvstDVRirgURePTeCA==",
+    "version":  "1.0.117",
+    "releaseDate":  "2026-12-20",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.117/Gest7-1.0.117-actualizacion.zip",
+    "sha256":  "b38a03ad557830922c80c68b635083dff8a37ba440383528bf732a7b5ba423e6",
+    "notes":  "Nueva ayuda con la mascota de GEST7: te lleva directamente a cada funcion y te ensena solo lo de tu perfil",
+    "firma":  "3BdFfKBIYPLf3syZP4SGMKAxfEeB3R0dmCRz1y095QxInmF55s+BCKQ4KX1+tvqqRBx8nlBThV2ouVD8MZ32Dg==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.116/Gest7-1.0.116.zip",
-                     "sha256":  "70064d57bfc39c4d7a66496a849c21c5139b96c43177bc972f69bcd5144b2343"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.117/Gest7-1.0.117.zip",
+                     "sha256":  "c07b677bf18a67abb748895ad5c07135ea289c3a217c5f47b371182d62e17e84"
                  }
 }
