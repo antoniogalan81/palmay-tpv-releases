@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.118",
+    "version":  "1.0.119",
     "releaseDate":  "2026-12-23",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.118/Gest7-1.0.118-actualizacion.zip",
-    "sha256":  "30328750f7cd9a42ab8641ba352512cfdbd253d95a0838474527d2aa3ce85d15",
-    "notes":  "La caja que cambia de tienda sincroniza bien sus jornadas; mejoras de la ayuda",
-    "firma":  "Asikl25KiRnG3EkKtJNzG4enV6RH7ohxYrWy/XnzzlEeKg4BUAQdoX17gzKvSnqxtLHyhvo7JHrmwdkXvhm1BQ==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.119/Gest7-1.0.119-actualizacion.zip",
+    "sha256":  "1305c33e0724f2c08739e58e6ab4f85466652457f808ef3c476e13dd72e262b6",
+    "notes":  "Lo apartado para otra tienda vuelve a subir al regresar a ella; mejoras de la ayuda de mercancia",
+    "firma":  "T4OoFwqcCaBCLuyJ3vBEGmT4vHhwrzG3TJNyBDZBJZH84Vn7wg0tB3ZeA3S4km2kNBnDYLErpRTBcc5gG2U4Bw==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.118/Gest7-1.0.118.zip",
-                     "sha256":  "243b26be1a99862719c6e6b4e8b0bbaf4b07915d178002414e2470caa6a2a704"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.119/Gest7-1.0.119.zip",
+                     "sha256":  "6f3305c5647f8ee95a222ba2c4597a14b121a78ba8c9e6a8817042698508d114"
                  }
 }
