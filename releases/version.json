@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.117",
-    "releaseDate":  "2026-12-20",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.117/Gest7-1.0.117-actualizacion.zip",
-    "sha256":  "b38a03ad557830922c80c68b635083dff8a37ba440383528bf732a7b5ba423e6",
-    "notes":  "Nueva ayuda con la mascota de GEST7: te lleva directamente a cada funcion y te ensena solo lo de tu perfil",
-    "firma":  "3BdFfKBIYPLf3syZP4SGMKAxfEeB3R0dmCRz1y095QxInmF55s+BCKQ4KX1+tvqqRBx8nlBThV2ouVD8MZ32Dg==",
+    "version":  "1.0.118",
+    "releaseDate":  "2026-12-23",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.118/Gest7-1.0.118-actualizacion.zip",
+    "sha256":  "30328750f7cd9a42ab8641ba352512cfdbd253d95a0838474527d2aa3ce85d15",
+    "notes":  "La caja que cambia de tienda sincroniza bien sus jornadas; mejoras de la ayuda",
+    "firma":  "Asikl25KiRnG3EkKtJNzG4enV6RH7ohxYrWy/XnzzlEeKg4BUAQdoX17gzKvSnqxtLHyhvo7JHrmwdkXvhm1BQ==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.117/Gest7-1.0.117.zip",
-                     "sha256":  "c07b677bf18a67abb748895ad5c07135ea289c3a217c5f47b371182d62e17e84"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.118/Gest7-1.0.118.zip",
+                     "sha256":  "243b26be1a99862719c6e6b4e8b0bbaf4b07915d178002414e2470caa6a2a704"
                  }
 }
