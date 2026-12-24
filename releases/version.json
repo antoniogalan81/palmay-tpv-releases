@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.119",
-    "releaseDate":  "2026-12-23",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.119/Gest7-1.0.119-actualizacion.zip",
-    "sha256":  "1305c33e0724f2c08739e58e6ab4f85466652457f808ef3c476e13dd72e262b6",
-    "notes":  "Lo apartado para otra tienda vuelve a subir al regresar a ella; mejoras de la ayuda de mercancia",
-    "firma":  "T4OoFwqcCaBCLuyJ3vBEGmT4vHhwrzG3TJNyBDZBJZH84Vn7wg0tB3ZeA3S4km2kNBnDYLErpRTBcc5gG2U4Bw==",
+    "version":  "1.0.120",
+    "releaseDate":  "2026-12-24",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.120/Gest7-1.0.120-actualizacion.zip",
+    "sha256":  "dec8620be5b2a50ea1532affe16ac50e908112d316a1124f3c19862339f48ec7",
+    "notes":  "Actualizacion mas ligera y mejoras de seguridad. La caja conserva sus empleadas aunque falle la conexion",
+    "firma":  "MDo4p04YNICd4DRwmxu57fN7QQkdKIUkGEoN+vpAWByynok6VDh2wRz67Or8RR7JOOiWOV844BD8820xvAlTCA==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.119/Gest7-1.0.119.zip",
-                     "sha256":  "6f3305c5647f8ee95a222ba2c4597a14b121a78ba8c9e6a8817042698508d114"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.120/Gest7-1.0.120.zip",
+                     "sha256":  "6d2cf6ca0c4d93368678f4ffca17491b892a68f4a201b99f20cff38063540f74"
                  }
 }
