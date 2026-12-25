@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.121",
+    "version":  "1.0.122",
     "releaseDate":  "2026-12-25",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.121/Gest7-1.0.121-actualizacion.zip",
-    "sha256":  "6f47b2d5fbc95e3bf84e9973bf1560ffdf2c64d5a8dbc1ad58040c7ed708bd25",
-    "notes":  "Los PIN se guardan mejor protegidos en la caja. Nadie tiene que cambiar el suyo",
-    "firma":  "U5c9idkhEGBHWC5E/8+ySaWP8WoZW61bnhmZTtlAV+96H9ADhYTljz6sp4f5JOt2EbjfSStVj/FV6ZQaTVQyCw==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.122/Gest7-1.0.122-actualizacion.zip",
+    "sha256":  "4423bf7ce40700b226c3a8df6a7bfe3bd07c54a96c64bc3787d1e456cdd26d59",
+    "notes":  "La ayuda guiada marca en la pantalla lo que dice cada paso. En Refuerzo, la ventana ya no se sale de la pantalla cuando hay muchas personas.",
+    "firma":  "ECst3R94z5UthioB8fpPxmOJsJoD10dP0wc/8bbZgH6x85gzeJ7ExamfXJN5yHAs70GK8z0tyl37NtoQImBxBw==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.121/Gest7-1.0.121.zip",
-                     "sha256":  "a9619d332233e71561f776a3460fabdee068fbf59d08812666dff1caecbad076"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.122/Gest7-1.0.122.zip",
+                     "sha256":  "9bd3676119bfc193b0e8ef3b1f34ff1a9f1f763b2e7f85368bffea195623f3fb"
                  }
 }
