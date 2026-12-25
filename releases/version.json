@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.122",
+    "version":  "1.0.123",
     "releaseDate":  "2026-12-25",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.122/Gest7-1.0.122-actualizacion.zip",
-    "sha256":  "4423bf7ce40700b226c3a8df6a7bfe3bd07c54a96c64bc3787d1e456cdd26d59",
-    "notes":  "La ayuda guiada marca en la pantalla lo que dice cada paso. En Refuerzo, la ventana ya no se sale de la pantalla cuando hay muchas personas.",
-    "firma":  "ECst3R94z5UthioB8fpPxmOJsJoD10dP0wc/8bbZgH6x85gzeJ7ExamfXJN5yHAs70GK8z0tyl37NtoQImBxBw==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.123/Gest7-1.0.123-actualizacion.zip",
+    "sha256":  "ff2c97faa7c6a0ef25a5d3c451c90e795ca63c6e3ecd20f064716909fbc746c6",
+    "notes":  "El modo ayuda pone un ? en cada boton. Al pulsarlo te dice que hace y como se usa.",
+    "firma":  "1xSJlNoeobCwJ9g9Zvs+YB6rAoiar8VBwC/rMj0+zAIT4agDIklnTzqP/HpeCGSogmTnQxCk8jao752q74/9AA==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.122/Gest7-1.0.122.zip",
-                     "sha256":  "9bd3676119bfc193b0e8ef3b1f34ff1a9f1f763b2e7f85368bffea195623f3fb"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.123/Gest7-1.0.123.zip",
+                     "sha256":  "34765f6d67349d2cc0dd1458b6a704569ba2814aad319445e99e9fea9155dfcf"
                  }
 }
