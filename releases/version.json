@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.123",
+    "version":  "1.0.124",
     "releaseDate":  "2026-12-25",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.123/Gest7-1.0.123-actualizacion.zip",
-    "sha256":  "ff2c97faa7c6a0ef25a5d3c451c90e795ca63c6e3ecd20f064716909fbc746c6",
-    "notes":  "El modo ayuda pone un ? en cada boton. Al pulsarlo te dice que hace y como se usa.",
-    "firma":  "1xSJlNoeobCwJ9g9Zvs+YB6rAoiar8VBwC/rMj0+zAIT4agDIklnTzqP/HpeCGSogmTnQxCk8jao752q74/9AA==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.124/Gest7-1.0.124-actualizacion.zip",
+    "sha256":  "49505343bdde1a7d44e9194af05c39ea4cffff75cf7f81d83b6c284a5cb9c818",
+    "notes":  "El modo ayuda pone un ? tambien en los datos: totales, columnas y estados. Al pulsarlo te dice que es cada cosa.",
+    "firma":  "kwpZBHmgb0G/8nOTanMyZet9E20TcPsW4tiSF5SWaVptqQPZoWvou/rTwMpRWzAwKkLEsW+6pIBLm6awIFj6DA==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.123/Gest7-1.0.123.zip",
-                     "sha256":  "34765f6d67349d2cc0dd1458b6a704569ba2814aad319445e99e9fea9155dfcf"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.124/Gest7-1.0.124.zip",
+                     "sha256":  "9838f765816f58f5c2006ba80c4dcd956904dfb47e400490c19fab310aadea31"
                  }
 }
