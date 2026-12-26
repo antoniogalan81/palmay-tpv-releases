@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.125",
-    "releaseDate":  "2026-12-25",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.125/Gest7-1.0.125-actualizacion.zip",
-    "sha256":  "8b5010da531ac8820529364d3caafedbbe43983d43bfe3dd45bb2df63815c8ba",
-    "notes":  "Mejoras internas de la caja. No cambia nada en tu forma de trabajar.",
-    "firma":  "ECKAFCVe442HXSraZ3BhFEZGlpt0hbdEy9OTP8/rS2vcFf1F6KXybTuGwtuzp4C0MGfGm0VyBGt349PckLgBCw==",
+    "version":  "1.0.126",
+    "releaseDate":  "2026-12-26",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.126/Gest7-1.0.126-actualizacion.zip",
+    "sha256":  "03dac416050b7789fcadd5e096ff5a8fbfdb14befead0a49e475b84591f4a0a4",
+    "notes":  "Facturas rectificativas mas claras al devolver y mejoras internas. Todo sigue funcionando igual que siempre.",
+    "firma":  "e1eFZfiNkX0HPkqrVvPQuzG0AKG4MnUSjm+1MRnAS8pBBXy3DqpP/j+y2W1qUo6mWsSU4mv9OB/E8qyha9o9BA==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.125/Gest7-1.0.125.zip",
-                     "sha256":  "a99c7d657427de7aaa174af24bad4fc1f7383741daa6a8341a3e0e06352b8da3"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.126/Gest7-1.0.126.zip",
+                     "sha256":  "8b4e8106413a77cbfe8a171ecdc741fcb8efe6eab9c9f90813b76db15db7c0df"
                  }
 }
