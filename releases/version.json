@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.127",
+    "version":  "1.0.128",
     "releaseDate":  "2026-12-26",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.127/Gest7-1.0.127-actualizacion.zip",
-    "sha256":  "b14e972699ada0ce2fa342a44855d35526c5819d9eebfd9429d9fbb81d298769",
-    "notes":  "Las empresas pueden activar VERI*FACTU cuando quieran desde Ajustes. Todo sigue funcionando igual que siempre.",
-    "firma":  "BW/TDwpI8k6I+QzUttQbNkAsxhB8nkyCW0FS1PLxx9hYhbXXAn+WPP6tvYUMNHIII7yyOm/73RtVdcnZB7BYDg==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.128/Gest7-1.0.128-actualizacion.zip",
+    "sha256":  "36ad0540011add6244845d592553b2568be20ce2e6d6aba97ed6b7889c68f232",
+    "notes":  "La caja prepara las facturas de las ventas de la tienda online.",
+    "firma":  "KxdSjravuEra39+1IEFbubQHrL+cZE/j4YCIw/D1oeurO3b0wgx/1Jgzi/UBsvJEuJBLZAKGUHFLLsg7/w9BAQ==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.127/Gest7-1.0.127.zip",
-                     "sha256":  "a4d0b4345f207eb1a854b1d76fbf82c718be29325ad7167f1cae8baf9df5235a"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.128/Gest7-1.0.128.zip",
+                     "sha256":  "64b11bcc8322b063b931387876aeb28b79a8d87b41a7ff8d5872f29833543f57"
                  }
 }
