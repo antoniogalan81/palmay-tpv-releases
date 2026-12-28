@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.128",
-    "releaseDate":  "2026-12-26",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.128/Gest7-1.0.128-actualizacion.zip",
-    "sha256":  "36ad0540011add6244845d592553b2568be20ce2e6d6aba97ed6b7889c68f232",
-    "notes":  "La caja prepara las facturas de las ventas de la tienda online.",
-    "firma":  "KxdSjravuEra39+1IEFbubQHrL+cZE/j4YCIw/D1oeurO3b0wgx/1Jgzi/UBsvJEuJBLZAKGUHFLLsg7/w9BAQ==",
+    "version":  "1.0.129",
+    "releaseDate":  "2026-12-28",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.129/Gest7-1.0.129-actualizacion.zip",
+    "sha256":  "9459f7a26efe6adfaa9b4f39e93e24fd9f2e04a07805db59a1641177ca40fd6f",
+    "notes":  "Encargos con senal: el cliente deja una parte y el resto queda a su nombre. Enlace de pago: mandas un enlace y paga con tarjeta desde casa (la empresa conecta antes su cuenta de Stripe). Tique digital: el cliente se lo lleva en el movil con un codigo QR o por correo.",
+    "firma":  "Hg6oRxcC/pdgodP7U69LHa0OvlkWnbolMmwcvLWRIQKbYP16vTWonuvh+6ZL373TAbEPAygfcToIJxQNjPLIAw==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.128/Gest7-1.0.128.zip",
-                     "sha256":  "64b11bcc8322b063b931387876aeb28b79a8d87b41a7ff8d5872f29833543f57"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.129/Gest7-1.0.129.zip",
+                     "sha256":  "5de8c91a2ccb1b543922c9d9669ca12a8022d66338f69d5834ccf02e6abe2336"
                  }
 }
