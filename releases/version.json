@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.133",
-    "releaseDate":  "2026-12-28",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.133/Gest7-1.0.133-actualizacion.zip",
-    "sha256":  "98fff3075e66dd6aa1621ac2561a9f7ac9a5645afba4334458bfdd7b49fa9a4f",
-    "notes":  "Packs a precio cerrado y puntos para tus clientes, si los enciendes en Configuracion. Las etiquetas de lo que va al peso dicen el precio por kilo. La caja busca mas rapido.",
-    "firma":  "ejasJ7hI+w14GKOo2xXJxRDDNNxAR+0FH3xD/m8zHKyRxn0KEJiZLkuC9SK18MoHi4UzaRQ0+CsqUtkvZKw2Dw==",
+    "version":  "1.0.134",
+    "releaseDate":  "2026-12-29",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.134/Gest7-1.0.134-actualizacion.zip",
+    "sha256":  "9f78c44978179e3a5cd5397bd59076ddc3abf601193bf7af204dfdda037a0a1e",
+    "notes":  "Mas rapida y fiable al vender y sincronizar. Cobro de mesas sin duplicar. Las ventas ya cerradas se corrigen con una devolucion.",
+    "firma":  "joLJgaApsjbfIdBCq2+0zAZajC8qW6VKYFdBoafZFU5MYN0MQL+uxv7vtWx8dwOnorjtavwGArKHeq4PlZ1pBA==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.133/Gest7-1.0.133.zip",
-                     "sha256":  "a07ca20f83e4c14fe1fb5e7c2a7a7cafb7cde0106347c0861174744e1a2f6c6e"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.134/Gest7-1.0.134.zip",
+                     "sha256":  "aa394aace9b327f2c1db1d82c5948af8ea4281536c2fe0579ee84cc04fc60d8c"
                  }
 }
