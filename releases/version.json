@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.131",
+    "version":  "1.0.132",
     "releaseDate":  "2026-12-28",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.131/Gest7-1.0.131-actualizacion.zip",
-    "sha256":  "1765e3e1e1e8e638d8bccfb0d5e77bfd4fa860a6d296d21f3567b74bd8beacb6",
-    "notes":  "Nuevo boton Practicar en la entrada: cobra de mentira para aprender, sin que nada cuente.",
-    "firma":  "jvn1zo5D0yGSkxGG2rQBcU5eJja46jxtwvRn8DFQ/iWnduz84U85RY0eopxlxjiDiIiWb0I36G4PKkGXi/qsCQ==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.132/Gest7-1.0.132-actualizacion.zip",
+    "sha256":  "f069774fa17ae2953061a9fb5aa5a503dc410150c76d51fa780cadcf8866397b",
+    "notes":  "La caja sugiere que mas ofrecer al cliente segun tus ventas. Arreglado un 0 que salia pegado al precio en el buscador.",
+    "firma":  "zfTX9pbMGkJa6HJcMaoSb05L4Cx65wsV+DsxhY6ytZrlrBVc33uoden666uELHm1FgJSugazkGVatOkPqtZSDw==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.131/Gest7-1.0.131.zip",
-                     "sha256":  "6b6707405497638191a9dfa67f9af772cdca66a7e16f028f2143d430335797b5"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.132/Gest7-1.0.132.zip",
+                     "sha256":  "3af308f82a93bc1780473a10724c67e695de06a3d7f2d291903fa68dcfd90d88"
                  }
 }
