@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.132",
+    "version":  "1.0.133",
     "releaseDate":  "2026-12-28",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.132/Gest7-1.0.132-actualizacion.zip",
-    "sha256":  "f069774fa17ae2953061a9fb5aa5a503dc410150c76d51fa780cadcf8866397b",
-    "notes":  "La caja sugiere que mas ofrecer al cliente segun tus ventas. Arreglado un 0 que salia pegado al precio en el buscador.",
-    "firma":  "zfTX9pbMGkJa6HJcMaoSb05L4Cx65wsV+DsxhY6ytZrlrBVc33uoden666uELHm1FgJSugazkGVatOkPqtZSDw==",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.133/Gest7-1.0.133-actualizacion.zip",
+    "sha256":  "98fff3075e66dd6aa1621ac2561a9f7ac9a5645afba4334458bfdd7b49fa9a4f",
+    "notes":  "Packs a precio cerrado y puntos para tus clientes, si los enciendes en Configuracion. Las etiquetas de lo que va al peso dicen el precio por kilo. La caja busca mas rapido.",
+    "firma":  "ejasJ7hI+w14GKOo2xXJxRDDNNxAR+0FH3xD/m8zHKyRxn0KEJiZLkuC9SK18MoHi4UzaRQ0+CsqUtkvZKw2Dw==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.132/Gest7-1.0.132.zip",
-                     "sha256":  "3af308f82a93bc1780473a10724c67e695de06a3d7f2d291903fa68dcfd90d88"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.133/Gest7-1.0.133.zip",
+                     "sha256":  "a07ca20f83e4c14fe1fb5e7c2a7a7cafb7cde0106347c0861174744e1a2f6c6e"
                  }
 }
