@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.135",
-    "releaseDate":  "2026-12-29",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.135/Gest7-1.0.135-actualizacion.zip",
-    "sha256":  "7c6810110b835babb16271db1b068e36110cfccb8416ec735f42cfea7715dd30",
-    "notes":  "Ahora se puede probar la caja con una tienda de ejemplo, sin crear cuenta.",
-    "firma":  "DLG95ZWnp2if1xgCx/E9mjKw6SCctRSm7ISi+tWzGajikRTpuy5C+Reb+oq8W0gfDBpSZCYcGtoJD3v4nB/oDA==",
+    "version":  "1.0.136",
+    "releaseDate":  "2026-12-31",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.136/Gest7-1.0.136-actualizacion.zip",
+    "sha256":  "63b088451e945574b693da7e83f6801cebb8cdcfd6a6fd744b4d4c94d1e9ba3b",
+    "notes":  "Anade tallas y colores a un articulo desde Mercancia, y escribe mensajes al jefe o a administracion desde la caja.",
+    "firma":  "fPFkIdtDJVyudNkjHVBm/2OcTIoyxmQs+8eN8q4fn8YgK9EYZXhLLKMT1ZFy98lpJfHOEwku2GQPDhp/Ge4uCA==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.135/Gest7-1.0.135.zip",
-                     "sha256":  "941205a7164237b1c87106d46e6f48103574538981847301ca15370d80bc4ff2"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.136/Gest7-1.0.136.zip",
+                     "sha256":  "e29253cd3dcd778fa8b83b771f961000941a2d75dbabf6e43df31695dcc9eb43"
                  }
 }
