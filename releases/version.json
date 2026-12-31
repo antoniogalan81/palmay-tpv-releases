@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.136",
-    "releaseDate":  "2026-12-31",
-    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.136/Gest7-1.0.136-actualizacion.zip",
-    "sha256":  "63b088451e945574b693da7e83f6801cebb8cdcfd6a6fd744b4d4c94d1e9ba3b",
-    "notes":  "Anade tallas y colores a un articulo desde Mercancia, y escribe mensajes al jefe o a administracion desde la caja.",
-    "firma":  "fPFkIdtDJVyudNkjHVBm/2OcTIoyxmQs+8eN8q4fn8YgK9EYZXhLLKMT1ZFy98lpJfHOEwku2GQPDhp/Ge4uCA==",
+    "version":  "1.0.137",
+    "releaseDate":  "2027-01-01",
+    "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.137/Gest7-1.0.137-actualizacion.zip",
+    "sha256":  "f7dd97f95d9eab8f5c4438821955b2b24828aa42b6ba46021e220c87f9b369c7",
+    "notes":  "Bares y restaurantes: mesas, menu del dia, cocina y cuentas por partes. En las tiendas todo sigue igual.",
+    "firma":  "byHXKmAG7tvhxphH5cok82lBa4xbXfH1WG6An1V9WJgYr/7DW8xz1q2xC32PvEDmagSsH44OCPWNsGgxuVrUCg==",
     "descarga":  {
-                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.136/Gest7-1.0.136.zip",
-                     "sha256":  "e29253cd3dcd778fa8b83b771f961000941a2d75dbabf6e43df31695dcc9eb43"
+                     "url":  "https://github.com/antoniogalan81/palmay-tpv-releases/releases/download/v1.0.137/Gest7-1.0.137.zip",
+                     "sha256":  "ca0bf6b390958b4875e63db0cb200f761d862b5f64c670fc928a21660c0913a9"
                  }
 }
